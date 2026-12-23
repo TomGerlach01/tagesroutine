@@ -1,5 +1,5 @@
 // Hält die Seite für den Betrieb ohne Netz vor. Mit Netz wird immer die aktuelle Fassung geladen.
-const CACHE = 'tagesroutine-v1';
+const CACHE = 'tagesroutine-v2';
 const FILES = [
   './',
   'index.html',
